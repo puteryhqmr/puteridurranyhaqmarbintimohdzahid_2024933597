@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skills & Projects | Puteri Durrany</title>
+    <link rel="stylesheet" href="style.css"> <!-- Your main CSS file -->
+    <link rel="stylesheet" href="styles_custom.css"> <!-- Your new custom styles -->
+</head>
+
+<body>
+
+    <header>
+        <img src="images/skills.jpg" alt="Header Banner of Puteri's E-Resume" style="height:500px" />
+    </header>
+
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">My Profile</a>
+        <a href="education.html">Education &amp; Achievements</a>
+        <a href="skills.html">Skills &amp; Projects</a>
+        <a href="passion.html">Passion &amp; Interests</a>
+        <a href="gallery.html">Travel Map</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
+
+    <main>
+        <h1>Skills & Projects</h1>
+
+        <h2>My Skills</h2>
+        <div class="skills">
+  
+            <div class="skill-card" onclick="toggleDetails('webDev')">
+                <i class="fas fa-laptop-code"></i>
+                <span>Web Development</span>
+                <div class="details" id="webDev">
+                    <ul>
+                        <li>HTML (Basic)</li>
+                        <li>CSS (Basic)</li>
+                        <li>JavaScript (Basic)</li>
+                    </ul>
+                </div>
+            </div>
+
+         
+            <div class="skill-card" onclick="toggleDetails('microsoft')">
+                <i class="fas fa-book"></i>
+                <span>Microsoft</span>
+                <div class="details" id="microsoft">
+                    <ul>
+                        <li>Microsoft Word (Proficient)</li>
+                        <li>Microsoft Excel (Proficient)</li>
+                        <li>Microsoft PowerPoint (Proficient)</li>
+                    </ul>
+                </div>
+            </div>
+
+    
+            <div class="skill-card" onclick="toggleDetails('programming')">
+                <i class="fas fa-code"></i>
+                <span>Programming</span>
+                <div class="details" id="programming">
+                    <ul>
+                        <li>Python Programming (Basic)</li>
+                    </ul>
+                </div>
+            </div>
+
+          
+            <div class="skill-card" onclick="toggleDetails('digitalMedia')">
+                <i class="fas fa-paint-brush"></i>
+                <span>Digital Media</span>
+                <div class="details" id="digitalMedia">
+                    <ul>
+                        <li>Adobe Photoshop (Basic)</li>
+                        <li>Adobe Illustrator (Basic)</li>
+                        <li>Adobe Animate (Basic)</li>
+                        <li>Canva (Skilled)</li>
+                    </ul>
+                </div>
+            </div>
+
+         
+            <div class="skill-card" onclick="toggleDetails('languages')">
+                <i class="fas fa-language"></i>
+                <span>Languages</span>
+                <div class="details" id="languages">
+                    <ul>
+                        <li>Malay (Native)</li>
+                        <li>English (Fluent)</li>
+                        <li>Japanese (Basic)</li>
+                    </ul>
+                </div>
+            </div>
+
+        
+            <div class="skill-card" onclick="toggleDetails('softSkills')">
+                <i class="fas fa-users"></i>
+                <span>Soft Skills</span>
+                <div class="details" id="softSkills">
+                    <ul>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                        <li>Problem Solving</li>
+                        <li>Creativity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <h2>Projects</h2>
+        <table border="1" cellpadding="8">
+            <tr>
+                <th>Year</th>
+                <th>Project Title</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>2024</td>
+                <td>Python Library System</td>
+                <td>Developed a simple membership & loan system using Python and MySQL.</td>
+            </tr>
+            <tr>
+                <td>2025</td>
+                <td>HTML Personal Website</td>
+                <td>Designed and coded a personal E-Resume website for IML254.</td>
+            </tr>
+            <tr>
+		<td>2025</td>
+                <td>HTML Corporate Website</td>
+                <td>Designed and coded a group corporate website for IML254.</td>
+            </tr>
+            <tr>
+		<td>2025</td>
+                <td>Adobe Animate E-Resume</td>
+                <td>Created a simple E-Resume using Adobe Illustrator, Photoshop and Animate</td>
+            </tr>
+            <tr>
+		<td>2025</td>
+                <td>Adobe E-Magazine Project</td>
+                <td>Designed an E-Magazine for IML256 Group Project.</td>
+            </tr>
+        </table>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2025 Puteri Durrany. All rights reserved. <br />
+            Recommended browser: Google Chrome | Best viewed at 1366 x 768 resolution. <br />
+        </p>
+    </footer>
+    <script>
+        function toggleDetails(skillId) {
+            const details = document.getElementById(skillId);
+       
+            if (details.style.display === "block") {
+                details.style.display = "none";
+            } else {
+         
+                const allDetails = document.querySelectorAll('.details');
+                allDetails.forEach(detail => {
+                    detail.style.display = "none";
+                });
+      
+                details.style.display = "block";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Home | Puteri Durrany</title>
+
+    <meta name="author" content="Puteri Durrany" />
+    <meta name="description" content="Personal E-Resume Website of Puteri Durrany" />
+    <meta name="keywords" content="Puteri, UiTM, E-Resume, Library Informatics" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+   
+    <header>
+        <img src="images/header.jpg" style="height:500px" alt="Header Banner of Puteri's E-Resume" />
+    </header>
+
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">My Profile</a>
+        <a href="education.html">Education &amp; Achievements</a>
+        <a href="skills.html">Skills &amp; Projects</a>
+        <a href="passion.html">Passion &amp; Interests</a>
+        <a href="gallery.html">Travel Map</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
+
+<main>
+    <h1>𓆩 ☘︎ 𓆪 a little library of who I am 𓆩 ☘︎ 𓆪</h1>
+
+    <p>
+      <section class="music-player">
+            <div class="player">
+                <!-- Album Cover -->
+                <img class="album-cover" src="images/skzcover.jpg" alt="Album Cover" />
+
+                <!-- Track Info -->
+                <div class="track-info">
+                    <h3>Stray Kids</h3>
+                    <p>by Stray Kids</p>
+   <span>click to play music!</span>
+                </div>
+
+                <!-- Custom Audio Controls -->
+                <div class="controls">
+                    <!-- Play Button -->
+                    <button class="play-btn" id="playPauseBtn">
+                        <i class="fas fa-play"></i>
+                    </button>
+                    <!-- Progress Bar -->
+                    <input type="range" id="progressBar" value="0" step="1" max="100" />
+                </div>
+
+                <!-- Audio Element -->
+                <audio id="audioPlayer" preload="auto">
+                    <source src="audio/skz.mp3" type="audio/mp3">
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+        </section>
+
+
+<section class="directory">
+    <div class="directory-header">
+        <h2>Directory</h2>
+        <span>click a card to open a section</span>
+    </div>
+
+    <div class="directory-grid">
+        <a href="profile.html" class="directory-card">
+            <img src="images/path_to_image1.jfif" alt="My Profile" class="directory-image"/>
+            <div class="directory-title">My Profile</div>
+        </a>
+
+        <a href="education.html" class="directory-card">
+            <img src="images/path_to_image2.jfif" alt="Education & Achievements" class="directory-image"/>
+            <div class="directory-title">Education & Achievements</div>
+        </a>
+
+        <a href="skills.html" class="directory-card">
+            <img src="images/path_to_image3.jfif" alt="Skills & Projects" class="directory-image"/>
+            <div class="directory-title">Skills & Projects</div>
+        </a>
+
+        <a href="passion.html" class="directory-card">
+            <img src="images/path_to_image4.jfif" alt="Passion & Interests" class="directory-image"/>
+            <div class="directory-title">Passion & Interests</div>
+        </a>
+
+        <a href="gallery.html" class="directory-card">
+            <img src="images/path_to_image5.jfif" alt="Travel Map" class="directory-image"/>
+            <div class="directory-title">Travel Map</div>
+        </a>
+
+        <a href="contact.html" class="directory-card">
+            <img src="images/path_to_image6.jfif" alt="Contact Me" class="directory-image"/>
+            <div class="directory-title">Contact Me</div>
+        </a>
+    </div>
+</section>
+
+</main>
+
+
+
+<footer>
+    <p>
+        &copy; 2025 Puteri Durrany. All rights reserved. <br />
+        Recommended browser: Google Chrome | Best viewed at 1366 x 768 resolution. <br />
+        Last updated: <span id="lastUpdate"></span>
+    </p>
+
+    <script>
+        var today = new Date();
+        var options = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById("lastUpdate").textContent = today.toLocaleDateString('en-GB', options);
+
+    const playPauseBtn = document.getElementById("playPauseBtn");
+    const audioPlayer = document.getElementById("audioPlayer");
+    const progressBar = document.getElementById("progressBar");
+
+    playPauseBtn.addEventListener("click", () => {
+        if (audioPlayer.paused) {
+            audioPlayer.play();
+            playPauseBtn.innerHTML = '<i class="fas fa-pause"></i>'; 
+        } else {
+            audioPlayer.pause();
+            playPauseBtn.innerHTML = '<i class="fas fa-play"></i>'; 
+        }
+    });
+
+    audioPlayer.addEventListener("timeupdate", () => {
+        const progress = (audioPlayer.currentTime / audioPlayer.duration) * 100;
+        progressBar.value = progress;
+    });
+
+    progressBar.addEventListener("input", () => {
+        const newTime = (progressBar.value / 100) * audioPlayer.duration;
+        audioPlayer.currentTime = newTime;
+    });
+    </script>
+
+
+</footer>
+
+</body>
+</html>

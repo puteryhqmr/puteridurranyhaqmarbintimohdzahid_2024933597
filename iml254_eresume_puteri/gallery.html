@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery | Puteri Durrany</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+    <header>
+        <img src="images/travel.jpg" style="height:500px" alt="Header Banner of Puteri's E-Resume" />
+    </header>
+ 
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">My Profile</a>
+        <a href="education.html">Education &amp; Achievements</a>
+        <a href="skills.html">Skills &amp; Projects</a>
+        <a href="passion.html">Passion &amp; Interests</a>
+        <a href="gallery.html">Travel Map</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
+
+    <main>
+       
+        <section id="travel-log" class="travel-log">
+            <h1>My Travel Adventures 🌍</h1>
+            <p>Come along and explore the amazing places I've had the chance to visit! From city landmarks to quiet corners of nature, each trip brings unforgettable experiences.</p>
+            
+          
+            <div class="timeline-entry">
+                <div class="entry-card">
+              
+                    <img src="images/singapore.jpg" alt="Singapore" class="small-banner">
+                    <h3>SINGAPORE</h3>
+                    <p>Explored iconic landmarks like Marina Bay Sands and Singapore Zoo. The city-state offered a beautiful blend of modern architecture and lush green spaces.</p>
+                    <button class="more-info-btn" onclick="toggleDetails(this)">More Info</button>
+                    <div class="extra-details">
+                        <p>I spent 4 days in Singapore, soaking in the vibrant culture and mesmerizing skyline. I also visited the zoo to experience various types of creatures!</p>
+                       
+                        <div class="additional-images">
+                            <img src="images/singapore1.jfif" alt="Singapore 1">
+                            <img src="images/singapore2.jfif" alt="Singapore 2">
+                            <img src="images/singapore3.jfif" alt="Singapore 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+      
+            <div class="timeline-entry">
+                <div class="entry-card">
+                
+                    <img src="images/osaka.jpg" alt="Osaka" class="small-banner">
+                    <h3>OSAKA, JAPAN</h3>
+                    <p>Visited Osaka Castle and Dotonbori street. Osaka is famous for its vibrant food culture, where I had some of the best takoyaki and okonomiyaki!</p>
+                    <button class="more-info-btn" onclick="toggleDetails(this)">More Info</button>
+                    <div class="extra-details">
+                        <p>I spent 5 days here, immersing myself in the local culture, visiting temples, and sampling street food at every corner. Osaka's warm hospitality made it feel like a second home.</p>
+                       
+                        <div class="additional-images">
+                            <img src="images/osaka1.jpg" alt="Osaka 1">
+                            <img src="images/osaka2.jfif" alt="Osaka 2">
+                            <img src="images/osaka3.jfif" alt="Osaka 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+          
+            <div class="timeline-entry">
+                <div class="entry-card">
+              
+                    <img src="images/tokyo.jpg" alt="Tokyo" class="small-banner">
+                    <h3>TOKYO, JAPAN</h3>
+                    <p>Visited places like Shibuya Crossing, Mt Fuji, Asakusa, and Akihabara. Tokyo’s vibrant energy and its perfect mix of ancient traditions with futuristic technology was a mesmerizing experience!</p>
+                    <button class="more-info-btn" onclick="toggleDetails(this)">More Info</button>
+                    <div class="extra-details">
+                        <p>Spending 6 days in Tokyo was a whirlwind. From enjoying sushi at Tsukiji Market to visiting tranquil shrines, I had an unforgettable experience exploring this dynamic city.</p>
+                     
+                        <div class="additional-images">
+                            <img src="images/tokyo1.jfif" alt="Tokyo 1">
+                            <img src="images/tokyo2.jfif" alt="Tokyo 2">
+                            <img src="images/tokyo3.jfif" alt="Tokyo 3">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function toggleDetails(button) {
+            const extraDetails = button.nextElementSibling;
+            const additionalImages = extraDetails.querySelector(".additional-images");
+            const isVisible = extraDetails.style.display === "block";
+
+            if (isVisible) {
+                extraDetails.style.display = "none"; 
+                additionalImages.style.display = "none"; 
+                button.textContent = "More Info";  
+            } else {
+                extraDetails.style.display = "block"; 
+                additionalImages.style.display = "flex"; 
+                button.textContent = "Show Less";  
+            }
+        }
+    </script>
+
+    <footer>
+            <p>
+        &copy; 2025 Puteri Durrany. All rights reserved. <br />
+        Recommended browser: Google Chrome | Best viewed at 1366 x 768 resolution. <br />
+        
+    </p>
+    </footer>
+</body>
+</html>
